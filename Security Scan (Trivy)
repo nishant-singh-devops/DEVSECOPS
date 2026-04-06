@@ -1,0 +1,3 @@
+- name: Scan Image
+  run: |
+    docker run aquasec/trivy image nginx
